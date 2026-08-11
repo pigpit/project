@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nanoclaw:contract-email-command:v1",
+  "title": "NanoClaw Queue Contract Email Command v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "contract_id", "contract_version", "contract_approval_id",
+    "artifact_id", "artifact_sha256", "recipient_verification_id", "recipient_email",
+    "outbound_account_id", "subject_template_version"
+  ],
+  "properties": {
+    "schema_version": {"const": "trade-case.v1"},
+    "contract_id": {"$ref": "#/$defs/id"},
+    "contract_version": {"type": "integer", "minimum": 1},
+    "contract_approval_id": {"$ref": "#/$defs/id"},
+    "artifact_id": {"$ref": "#/$defs/id"},
+    "artifact_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "recipient_verification_id": {"$ref": "#/$defs/id"},
+    "recipient_email": {"type": "string", "format": "email", "maxLength": 320},
+    "outbound_account_id": {"$ref": "#/$defs/id"},
+    "subject_template_version": {"type": "string", "minLength": 1, "maxLength": 120}
+  },
+  "$defs": {"id": {"type": "string", "minLength": 1, "maxLength": 128}}
+}

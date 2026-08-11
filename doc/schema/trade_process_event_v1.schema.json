@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nanoclaw:trade-process-event:v1",
+  "title": "NanoClaw Trade Process Event v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "event_id", "trade_case_id", "tenant_id", "customer_account_id", "sequence", "event_type", "node", "node_status", "occurred_at", "public_data"],
+  "properties": {
+    "schema_version": {"const": "trade-case.v1"},
+    "event_id": {"$ref": "#/$defs/id"},
+    "trade_case_id": {"$ref": "#/$defs/id"},
+    "tenant_id": {"$ref": "#/$defs/id"},
+    "customer_account_id": {"$ref": "#/$defs/id"},
+    "sequence": {"type": "integer", "minimum": 1},
+    "event_type": {"type": "string", "pattern": "^trade\\.[a-z0-9_.-]+$", "maxLength": 120},
+    "node": {"enum": ["inquiry_received", "requirements_reviewing", "quote_drafting", "waiting_quote_approval", "quote_publishing", "waiting_customer_quote_decision", "contract_rendering", "waiting_contract_approval", "waiting_contract_email", "email_sending", "waiting_signature", "signature_review", "completed"]},
+    "node_status": {"enum": ["queued", "running", "waiting_customer", "waiting_staff", "completed", "failed", "cancelled"]},
+    "occurred_at": {"type": "string", "format": "date-time", "pattern": "Z$"},
+    "public_data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "message_key": {"type": "string", "maxLength": 120},
+        "public_reference": {"type": "string", "maxLength": 128},
+        "error_code": {"type": "string", "pattern": "^trade_[a-z0-9_]+$", "maxLength": 120}
+      }
+    }
+  },
+  "$defs": {"id": {"type": "string", "minLength": 1, "maxLength": 128}}
+}

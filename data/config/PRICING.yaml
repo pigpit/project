@@ -1,0 +1,9 @@
+schema_version: trade-workbench.v1
+source_kind: pending
+currency: 待补充
+incoterms: []
+payment_terms: 待补充
+validity_days: null
+sample_rules: 待补充
+price_rules: []
+

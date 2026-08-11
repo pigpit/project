@@ -1,0 +1,14 @@
+schema_version: trade-workbench.v1
+target_regions: []
+target_countries: []
+buyer_types: []
+exclude_industries: []
+decision_maker_roles:
+  - Purchasing Manager
+  - Sourcing Manager
+  - Procurement Manager
+  - Category Manager
+  - Buyer
+compliance_rules: []
+status: 待补充
+

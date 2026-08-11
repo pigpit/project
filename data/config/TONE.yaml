@@ -1,0 +1,9 @@
+schema_version: trade-workbench.v1
+language: en
+style: professional_concise
+sender_signature: 待补充
+opt_out_text: 待补充
+first_email_words:
+  min: 120
+  max: 160
+

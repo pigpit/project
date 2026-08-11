@@ -1,0 +1,1 @@
+NanoClaw 把 AI 和人的职责拆开：AI 负责整理、检索和生成草稿，团队保留确认、审批和对外承诺。多入口消息进入统一 Gateway，但内部工作台和客户门户仍由不同权限的 Agent 处理。明确动作可以继续，模糊动作停在 pending confirmation。

@@ -1,0 +1,187 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed",
+  "output": {
+    "path": "E:\\agent\\nanoclaw\\outputs\\NanoClaw_项目产品介绍_动态版_20260728.pptx",
+    "bytes": 67444
+  },
+  "source": {
+    "svg_slide_count": 11,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "85e7a9f0eab58ad09a3aa2730ffe74219671007ce6fe3ac2827976683fc6482d",
+      "file_count": 11,
+      "files": [
+        {
+          "file": "P01_cover.svg",
+          "sha256": "d0c07f6f3ca395b7aa02e5958c1e1883e4fb2cd64d1f2627c56d862c6ebe74e1"
+        },
+        {
+          "file": "P02_problem.svg",
+          "sha256": "df1a0a2c0a8df8d5a3c1a3381239c6661c1f40106a65385b89bb80020ca5ca0d"
+        },
+        {
+          "file": "P03_positioning.svg",
+          "sha256": "a7cf6e07b96921a92ac10bf1d7bdb371971458dff206895c254a13730b7607ef"
+        },
+        {
+          "file": "P04_capabilities.svg",
+          "sha256": "e1ae69e3d39daf7939d7ae915fb72c1a4983c4035b4b7053adb0b5803c06464b"
+        },
+        {
+          "file": "P05_workflow.svg",
+          "sha256": "b3223199b11634838bc9ca8208ed8d05e166cd58014b59813f3970aa663559ed"
+        },
+        {
+          "file": "P06_architecture.svg",
+          "sha256": "cedba9a2657528d3d7910c91202379027b7fedac71143af3de2c5fea2df911d4"
+        },
+        {
+          "file": "P07_security.svg",
+          "sha256": "f8267eb4318e0c8954ce814cb9a6553a4a2a02fc883e03059d0ebb9c655bc10a"
+        },
+        {
+          "file": "P08_surfaces.svg",
+          "sha256": "13619e4b3ef997270622bd5df6e30431c10f28049acc76bdaca23691f9dbaf65"
+        },
+        {
+          "file": "P09_scenarios.svg",
+          "sha256": "5d23e4be5eadecc03cd78627bea9031be02bcdf824d62d92b61274ea1105adb9"
+        },
+        {
+          "file": "P10_status.svg",
+          "sha256": "97fd697c92a47caba79a552d4db55e7927d9046167ddc808008030f678201806"
+        },
+        {
+          "file": "P11_roadmap.svg",
+          "sha256": "c9d935db35a78f4c5a8d5972c4ecd104286fe394fc82c4bef30f6e9878c3178f"
+        }
+      ]
+    }
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 11,
+    "notes": 11,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "quality_gate": "passed",
+    "quality_warnings": "passed",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "85e7a9f0eab58ad09a3aa2730ffe74219671007ce6fe3ac2827976683fc6482d",
+      "file_count": 11,
+      "files": [
+        {
+          "file": "P01_cover.svg",
+          "sha256": "d0c07f6f3ca395b7aa02e5958c1e1883e4fb2cd64d1f2627c56d862c6ebe74e1"
+        },
+        {
+          "file": "P02_problem.svg",
+          "sha256": "df1a0a2c0a8df8d5a3c1a3381239c6661c1f40106a65385b89bb80020ca5ca0d"
+        },
+        {
+          "file": "P03_positioning.svg",
+          "sha256": "a7cf6e07b96921a92ac10bf1d7bdb371971458dff206895c254a13730b7607ef"
+        },
+        {
+          "file": "P04_capabilities.svg",
+          "sha256": "e1ae69e3d39daf7939d7ae915fb72c1a4983c4035b4b7053adb0b5803c06464b"
+        },
+        {
+          "file": "P05_workflow.svg",
+          "sha256": "b3223199b11634838bc9ca8208ed8d05e166cd58014b59813f3970aa663559ed"
+        },
+        {
+          "file": "P06_architecture.svg",
+          "sha256": "cedba9a2657528d3d7910c91202379027b7fedac71143af3de2c5fea2df911d4"
+        },
+        {
+          "file": "P07_security.svg",
+          "sha256": "f8267eb4318e0c8954ce814cb9a6553a4a2a02fc883e03059d0ebb9c655bc10a"
+        },
+        {
+          "file": "P08_surfaces.svg",
+          "sha256": "13619e4b3ef997270622bd5df6e30431c10f28049acc76bdaca23691f9dbaf65"
+        },
+        {
+          "file": "P09_scenarios.svg",
+          "sha256": "5d23e4be5eadecc03cd78627bea9031be02bcdf824d62d92b61274ea1105adb9"
+        },
+        {
+          "file": "P10_status.svg",
+          "sha256": "97fd697c92a47caba79a552d4db55e7927d9046167ddc808008030f678201806"
+        },
+        {
+          "file": "P11_roadmap.svg",
+          "sha256": "c9d935db35a78f4c5a8d5972c4ecd104286fe394fc82c4bef30f6e9878c3178f"
+        }
+      ]
+    },
+    "summary": {
+      "total": 11,
+      "passed": 11,
+      "warnings": 0,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 0,
+        "issues": []
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Arial",
+        "Microsoft YaHei, Arial, sans-serif"
+      ],
+      "generic_only_stacks": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 0,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "backup_path": null,
+  "conversion_trace_path": "E:\\agent\\nanoclaw\\projects\\nanoclaw_product_intro_ppt169_20260728\\validation\\nanoclaw_dynamic.trace.json"
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "push",
+      "effect_options": { "direction": "left" },
+      "duration": 0.45
+    },
+    "animation": {
+      "effect": "auto",
+      "duration": 0.45,
+      "stagger": 0.2,
+      "trigger": "on-click"
+    }
+  },
+  "slides": {
+    "P01_cover": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P02_problem": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P03_positioning": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P04_capabilities": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P05_workflow": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P06_architecture": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P07_security": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P08_surfaces": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P09_scenarios": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P10_status": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    },
+    "P11_roadmap": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.45 },
+      "animation": { "effect": "auto", "duration": 0.45, "stagger": 0.2, "trigger": "on-click" }
+    }
+  }
+}

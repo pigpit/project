@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nanoclaw:signature-receipt:v1",
+  "title": "NanoClaw Signed Contract Receipt v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "contract_id", "contract_version", "issued_artifact_sha256",
+    "signed_artifact_id", "signed_artifact_sha256", "source", "received_at"
+  ],
+  "properties": {
+    "schema_version": {"const": "trade-case.v1"},
+    "contract_id": {"$ref": "#/$defs/id"},
+    "contract_version": {"type": "integer", "minimum": 1},
+    "issued_artifact_sha256": {"$ref": "#/$defs/hash"},
+    "signed_artifact_id": {"$ref": "#/$defs/id"},
+    "signed_artifact_sha256": {"$ref": "#/$defs/hash"},
+    "source": {"enum": ["customer_upload", "email_intake", "staff_upload"]},
+    "received_at": {"type": "string", "format": "date-time", "pattern": "Z$"}
+  },
+  "$defs": {
+    "id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

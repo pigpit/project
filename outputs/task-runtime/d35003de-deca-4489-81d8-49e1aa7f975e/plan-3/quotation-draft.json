@@ -1,0 +1,15 @@
+{
+  "schema_version": "task-quote-draft.v1",
+  "task_id": "d35003de-deca-4489-81d8-49e1aa7f975e",
+  "plan_version": 3,
+  "buyer": "待补充",
+  "destination": "Hamburg",
+  "sku": "CB-3001",
+  "quantity": 1000,
+  "currency": "USD",
+  "total": 1904.4,
+  "incoterm": "CIF",
+  "payment_terms": "30% deposit, 70% before shipment",
+  "status": "pending_internal_review",
+  "warning": "演示产品和价格不可作为正式报价；未审核前不得向客户发布。"
+}

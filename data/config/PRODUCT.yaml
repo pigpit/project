@@ -1,0 +1,13 @@
+schema_version: trade-workbench.v1
+source_kind: demo_only
+database_authoritative: true
+company:
+  legal_name: 待补充
+  brand: 待补充
+  address: 待补充
+products: []
+missing_fields:
+  - company.legal_name
+  - company.brand
+  - company.address
+

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nanoclaw:trade-case:v1",
+  "title": "NanoClaw Trade Case v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "trade_case_id", "tenant_id", "customer_account_id",
+    "reference", "inquiry", "quote_status", "contract_status",
+    "delivery_status", "current_node", "node_status", "created_at", "updated_at"
+  ],
+  "properties": {
+    "schema_version": {"const": "trade-case.v1"},
+    "trade_case_id": {"$ref": "#/$defs/id"},
+    "tenant_id": {"$ref": "#/$defs/id"},
+    "customer_account_id": {"$ref": "#/$defs/id"},
+    "reference": {"type": "string", "minLength": 1, "maxLength": 80},
+    "inquiry": {"$ref": "#/$defs/inquiry"},
+    "quote_status": {"enum": ["not_started", "internal_draft", "pending_approval", "approved_pending_publication", "published", "revision_required", "customer_revision_requested", "accepted", "expired", "superseded"]},
+    "contract_status": {"enum": ["not_started", "rendering", "pending_approval", "revision_required", "approved_waiting_email", "issued_unsigned", "signed_copy_received", "signature_confirmed", "effective", "revoked"]},
+    "delivery_status": {"enum": ["not_queued", "pending", "sending", "accepted", "retry_wait", "dead_letter", "stale", "outcome_unknown"]},
+    "current_node": {"enum": ["inquiry_received", "requirements_reviewing", "quote_drafting", "waiting_quote_approval", "quote_publishing", "waiting_customer_quote_decision", "contract_rendering", "waiting_contract_approval", "waiting_contract_email", "email_sending", "waiting_signature", "signature_review", "completed"]},
+    "node_status": {"enum": ["queued", "running", "waiting_customer", "waiting_staff", "completed", "failed", "cancelled"]},
+    "waiting_since": {"oneOf": [{"$ref": "#/$defs/timestamp"}, {"type": "null"}]},
+    "created_at": {"$ref": "#/$defs/timestamp"},
+    "updated_at": {"$ref": "#/$defs/timestamp"},
+    "version": {"type": "integer", "minimum": 1}
+  },
+  "$defs": {
+    "id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "timestamp": {"type": "string", "format": "date-time", "pattern": "Z$"},
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "status", "evidence"],
+      "properties": {
+        "value": {},
+        "status": {"enum": ["header_confirmed", "extracted", "pending_confirmation", "human_confirmed"]},
+        "evidence": {"type": "string", "maxLength": 4000}
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["product", "specification", "quantity", "unit"],
+      "properties": {
+        "product": {"$ref": "#/$defs/field"},
+        "specification": {"$ref": "#/$defs/field"},
+        "quantity": {"$ref": "#/$defs/field"},
+        "unit": {"$ref": "#/$defs/field"},
+        "customer_part_number": {"$ref": "#/$defs/field"},
+        "notes": {"type": "string", "maxLength": 4000}
+      }
+    },
+    "inquiry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["inquiry_version", "status", "locale", "customer", "items", "missing_fields", "pending_confirmations"],
+      "properties": {
+        "inquiry_version": {"type": "integer", "minimum": 1},
+        "status": {"enum": ["draft", "ai_processing", "customer_action_required", "ready_for_quote", "cancelled"]},
+        "locale": {"enum": ["zh", "en", "de"]},
+        "customer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["contact_name", "company", "email", "country"],
+          "properties": {
+            "contact_name": {"$ref": "#/$defs/field"},
+            "company": {"$ref": "#/$defs/field"},
+            "email": {"$ref": "#/$defs/field"},
+            "country": {"$ref": "#/$defs/field"},
+            "billing_address": {"$ref": "#/$defs/field"}
+          }
+        },
+        "items": {"type": "array", "minItems": 1, "maxItems": 200, "items": {"$ref": "#/$defs/item"}},
+        "destination": {"$ref": "#/$defs/field"},
+        "incoterm": {"$ref": "#/$defs/field"},
+        "named_place": {"$ref": "#/$defs/field"},
+        "requested_delivery_date": {"$ref": "#/$defs/field"},
+        "currency_preference": {"$ref": "#/$defs/field"},
+        "payment_preference": {"$ref": "#/$defs/field"},
+        "missing_fields": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "pending_confirmations": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+      }
+    }
+  }
+}

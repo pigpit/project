@@ -1,0 +1,485 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "E:\\agent\\nanoclaw\\projects\\nanoclaw_product_intro_ppt169_20260728",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "85e7a9f0eab58ad09a3aa2730ffe74219671007ce6fe3ac2827976683fc6482d",
+    "file_count": 11,
+    "files": [
+      {
+        "file": "P01_cover.svg",
+        "sha256": "d0c07f6f3ca395b7aa02e5958c1e1883e4fb2cd64d1f2627c56d862c6ebe74e1"
+      },
+      {
+        "file": "P02_problem.svg",
+        "sha256": "df1a0a2c0a8df8d5a3c1a3381239c6661c1f40106a65385b89bb80020ca5ca0d"
+      },
+      {
+        "file": "P03_positioning.svg",
+        "sha256": "a7cf6e07b96921a92ac10bf1d7bdb371971458dff206895c254a13730b7607ef"
+      },
+      {
+        "file": "P04_capabilities.svg",
+        "sha256": "e1ae69e3d39daf7939d7ae915fb72c1a4983c4035b4b7053adb0b5803c06464b"
+      },
+      {
+        "file": "P05_workflow.svg",
+        "sha256": "b3223199b11634838bc9ca8208ed8d05e166cd58014b59813f3970aa663559ed"
+      },
+      {
+        "file": "P06_architecture.svg",
+        "sha256": "cedba9a2657528d3d7910c91202379027b7fedac71143af3de2c5fea2df911d4"
+      },
+      {
+        "file": "P07_security.svg",
+        "sha256": "f8267eb4318e0c8954ce814cb9a6553a4a2a02fc883e03059d0ebb9c655bc10a"
+      },
+      {
+        "file": "P08_surfaces.svg",
+        "sha256": "13619e4b3ef997270622bd5df6e30431c10f28049acc76bdaca23691f9dbaf65"
+      },
+      {
+        "file": "P09_scenarios.svg",
+        "sha256": "5d23e4be5eadecc03cd78627bea9031be02bcdf824d62d92b61274ea1105adb9"
+      },
+      {
+        "file": "P10_status.svg",
+        "sha256": "97fd697c92a47caba79a552d4db55e7927d9046167ddc808008030f678201806"
+      },
+      {
+        "file": "P11_roadmap.svg",
+        "sha256": "c9d935db35a78f4c5a8d5972c4ecd104286fe394fc82c4bef30f6e9878c3178f"
+      }
+    ]
+  },
+  "summary": {
+    "total": 11,
+    "passed": 11,
+    "warnings": 0,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#17191D": [
+        "P08_surfaces.svg"
+      ],
+      "#26334A": [
+        "P07_security.svg"
+      ],
+      "#2762D8": [
+        "P08_surfaces.svg"
+      ],
+      "#45536A": [
+        "P10_status.svg"
+      ],
+      "#D1C8E2": [
+        "P11_roadmap.svg"
+      ],
+      "#D7D2E6": [
+        "P01_cover.svg",
+        "P02_problem.svg",
+        "P03_positioning.svg",
+        "P04_capabilities.svg",
+        "P05_workflow.svg",
+        "P06_architecture.svg",
+        "P07_security.svg",
+        "P08_surfaces.svg",
+        "P09_scenarios.svg",
+        "P10_status.svg"
+      ],
+      "#E6EEFF": [
+        "P08_surfaces.svg"
+      ],
+      "#EEF4FF": [
+        "P08_surfaces.svg"
+      ],
+      "#F1F3F6": [
+        "P08_surfaces.svg"
+      ],
+      "#FFB08F": [
+        "P05_workflow.svg",
+        "P10_status.svg"
+      ],
+      "#FFFFFF": [
+        "P01_cover.svg",
+        "P02_problem.svg",
+        "P03_positioning.svg",
+        "P05_workflow.svg",
+        "P06_architecture.svg",
+        "P07_security.svg",
+        "P08_surfaces.svg",
+        "P09_scenarios.svg",
+        "P10_status.svg",
+        "P11_roadmap.svg"
+      ]
+    },
+    "fonts": {
+      "Arial": [
+        "P01_cover.svg",
+        "P02_problem.svg",
+        "P03_positioning.svg",
+        "P04_capabilities.svg",
+        "P05_workflow.svg",
+        "P06_architecture.svg",
+        "P07_security.svg",
+        "P08_surfaces.svg",
+        "P09_scenarios.svg",
+        "P10_status.svg",
+        "P11_roadmap.svg"
+      ]
+    },
+    "sizes": {
+      "13": [
+        "P01_cover.svg",
+        "P08_surfaces.svg"
+      ],
+      "52": [
+        "P01_cover.svg"
+      ]
+    }
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "P01_cover.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 1,
+        "contextual_values": {
+          "colors": [
+            "#D7D2E6",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "13": 2,
+          "52": 2
+        }
+      },
+      "passed": true,
+      "source_sha256": "d0c07f6f3ca395b7aa02e5958c1e1883e4fb2cd64d1f2627c56d862c6ebe74e1"
+    },
+    {
+      "file": "P02_problem.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P02_problem.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#D7D2E6",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "df1a0a2c0a8df8d5a3c1a3381239c6661c1f40106a65385b89bb80020ca5ca0d"
+    },
+    {
+      "file": "P03_positioning.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P03_positioning.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#D7D2E6",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "a7cf6e07b96921a92ac10bf1d7bdb371971458dff206895c254a13730b7607ef"
+    },
+    {
+      "file": "P04_capabilities.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P04_capabilities.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#D7D2E6"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "e1ae69e3d39daf7939d7ae915fb72c1a4983c4035b4b7053adb0b5803c06464b"
+    },
+    {
+      "file": "P05_workflow.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P05_workflow.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 20,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#D7D2E6",
+            "#FFB08F",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "b3223199b11634838bc9ca8208ed8d05e166cd58014b59813f3970aa663559ed"
+    },
+    {
+      "file": "P06_architecture.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P06_architecture.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 5,
+        "contextual_values": {
+          "colors": [
+            "#D7D2E6",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "cedba9a2657528d3d7910c91202379027b7fedac71143af3de2c5fea2df911d4"
+    },
+    {
+      "file": "P07_security.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P07_security.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#26334A",
+            "#D7D2E6",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "f8267eb4318e0c8954ce814cb9a6553a4a2a02fc883e03059d0ebb9c655bc10a"
+    },
+    {
+      "file": "P08_surfaces.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P08_surfaces.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 20,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#17191D",
+            "#2762D8",
+            "#D7D2E6",
+            "#E6EEFF",
+            "#EEF4FF",
+            "#F1F3F6",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "13": 2
+        }
+      },
+      "passed": true,
+      "source_sha256": "13619e4b3ef997270622bd5df6e30431c10f28049acc76bdaca23691f9dbaf65"
+    },
+    {
+      "file": "P09_scenarios.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P09_scenarios.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#D7D2E6",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "5d23e4be5eadecc03cd78627bea9031be02bcdf824d62d92b61274ea1105adb9"
+    },
+    {
+      "file": "P10_status.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P10_status.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 2,
+        "contextual_values": {
+          "colors": [
+            "#45536A",
+            "#D7D2E6",
+            "#FFB08F",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "97fd697c92a47caba79a552d4db55e7927d9046167ddc808008030f678201806"
+    },
+    {
+      "file": "P11_roadmap.svg",
+      "path": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P11_roadmap.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#D1C8E2",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "c9d935db35a78f4c5a8d5972c4ecd104286fe394fc82c4bef30f6e9878c3178f"
+    }
+  ]
+}

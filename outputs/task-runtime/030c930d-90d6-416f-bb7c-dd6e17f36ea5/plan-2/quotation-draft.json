@@ -1,0 +1,15 @@
+{
+  "schema_version": "task-quote-draft.v1",
+  "task_id": "030c930d-90d6-416f-bb7c-dd6e17f36ea5",
+  "plan_version": 2,
+  "buyer": "Nordlicht Trading GmbH",
+  "destination": "Hamburg",
+  "sku": "SP-2001",
+  "quantity": 500,
+  "currency": "USD",
+  "total": 6555.0,
+  "incoterm": "FOB",
+  "payment_terms": "30% deposit and 70% before shipment",
+  "status": "pending_internal_review",
+  "warning": "演示产品和价格不可作为正式报价；未审核前不得向客户发布。"
+}

@@ -1,0 +1,12 @@
+schema_version: trade-workbench.v1
+discovery_mode: whitelist
+collection_api:
+  provider: none
+  endpoint: ""
+  api_key_env: ""
+allowed_sources: []
+output_formats:
+  - csv
+  - json
+status: 待补充
+

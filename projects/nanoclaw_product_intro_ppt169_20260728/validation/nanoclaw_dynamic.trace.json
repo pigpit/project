@@ -1,0 +1,6122 @@
+{
+  "output": "outputs\\NanoClaw_项目产品介绍_动态版_20260728.pptx",
+  "slide_count": 11,
+  "slides": [
+    {
+      "slide_num": 1,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P01_cover.svg",
+      "page_role": "cover",
+      "summary": {
+        "converted": 5,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 3
+      },
+      "preprocess": [
+        {
+          "action": "flatten-positional-tspans",
+          "merge_paragraphs": true
+        }
+      ],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "id": "brand-plane",
+          "data-pptx-role": "decoration",
+          "shape_id": 2,
+          "bounds_emu": [
+            0,
+            0,
+            4476750,
+            6858000
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            685800,
+            609600,
+            1200150,
+            1123950
+          ],
+          "output_geometry": "preset",
+          "preset": "roundRect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 4,
+          "bounds_emu": [
+            846056,
+            735330,
+            1039894,
+            1146048
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            1382268,
+            707708,
+            2427936,
+            1030415
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            1385316,
+            991552,
+            2557729,
+            1196911
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "brand",
+          "data-pptx-bounds": "72 64 330 120",
+          "shape_id": 7,
+          "bounds_emu": [
+            685800,
+            609600,
+            2557729,
+            1196911
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            679704,
+            2194560,
+            3632401,
+            2429256
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            666750,
+            2684145,
+            4563732,
+            3446145
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 10,
+          "bounds_emu": [
+            666750,
+            3293745,
+            4012463,
+            4055745
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            685800,
+            4076700,
+            1466850,
+            4124325
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            677418,
+            4374832,
+            2789682,
+            5021389
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "cover-copy",
+          "data-pptx-bounds": "72 210 420 330",
+          "shape_id": 13,
+          "bounds_emu": [
+            666750,
+            2194560,
+            4563732,
+            5021389
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            6219825,
+            1371600,
+            10296525,
+            5448300
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 15,
+          "bounds_emu": [
+            6753225,
+            1905000,
+            9763125,
+            4914900
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "path",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            6286500,
+            2152650,
+            9639300,
+            4667250
+          ],
+          "output_geometry": "custom",
+          "fidelity": "visual-only",
+          "geometry_source": "svg-authored"
+        },
+        {
+          "tag": "path",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            6705600,
+            2152650,
+            8858250,
+            4667250
+          ],
+          "output_geometry": "custom",
+          "fidelity": "visual-only",
+          "geometry_source": "svg-authored"
+        },
+        {
+          "tag": "path",
+          "decision": "native",
+          "shape_id": 18,
+          "bounds_emu": [
+            7734300,
+            2152650,
+            9639300,
+            3409950
+          ],
+          "output_geometry": "custom",
+          "fidelity": "visual-only",
+          "geometry_source": "svg-authored"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            6591300,
+            2038350,
+            6819900,
+            2266950
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            7620000,
+            3295650,
+            7848600,
+            3524250
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 21,
+          "bounds_emu": [
+            8743950,
+            2038350,
+            8972550,
+            2266950
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 22,
+          "bounds_emu": [
+            8743950,
+            4552950,
+            8972550,
+            4781550
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            6781800,
+            2705100,
+            9734550,
+            4229100
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 24,
+          "bounds_emu": [
+            7024497,
+            2923699,
+            9036289,
+            3114389
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 25,
+          "bounds_emu": [
+            7020306,
+            3177540,
+            8154253,
+            3529584
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 26,
+          "bounds_emu": [
+            7023354,
+            3547110,
+            8004810,
+            3781806
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 27,
+          "bounds_emu": [
+            7023354,
+            3813810,
+            8352130,
+            4048506
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "rfq-card",
+          "data-pptx-bounds": "712 284 310 160",
+          "shape_id": 28,
+          "bounds_emu": [
+            6781800,
+            2705100,
+            9734550,
+            4229100
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 29,
+          "bounds_emu": [
+            6508242,
+            5474018,
+            7612380,
+            5738051
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 30,
+          "bounds_emu": [
+            8851392,
+            5474018,
+            10137267,
+            5738051
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "workflow-visual",
+          "data-pptx-bounds": "560 92 632 536",
+          "shape_id": 31,
+          "bounds_emu": [
+            6219825,
+            1371600,
+            10296525,
+            5738051
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 32,
+          "bounds_emu": [
+            680466,
+            6249352,
+            3200248,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 33,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 34,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 7,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 13,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 31,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 2,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P02_problem.svg",
+      "page_role": "content",
+      "summary": {
+        "converted": 6,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 4
+      },
+      "preprocess": [
+        {
+          "action": "flatten-positional-tspans",
+          "merge_paragraphs": true
+        }
+      ],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            572452,
+            2851084,
+            777811
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            860108,
+            7380637,
+            1476185
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 116",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            572452,
+            7380637,
+            1476185
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            677418,
+            1860232,
+            6913626,
+            2182939
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            685800,
+            2343150,
+            1371600,
+            2390775
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "intro",
+          "data-pptx-bounds": "72 180 1136 90",
+          "shape_id": 7,
+          "bounds_emu": [
+            677418,
+            1860232,
+            6913626,
+            2390775
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            685800,
+            3028950,
+            4019550,
+            5410200
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            974598,
+            3146108,
+            1496383,
+            3762185
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 10,
+          "bounds_emu": [
+            980694,
+            3789998,
+            2378678,
+            4171379
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            983742,
+            4254818,
+            3569208,
+            4804601
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "problem-1",
+          "data-pptx-bounds": "72 318 350 250",
+          "shape_id": 12,
+          "bounds_emu": [
+            685800,
+            3028950,
+            4019550,
+            5410200
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 13,
+          "bounds_emu": [
+            4429125,
+            3028950,
+            7762875,
+            5410200
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            4717923,
+            3146108,
+            5239708,
+            3762185
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 15,
+          "bounds_emu": [
+            4724019,
+            3789998,
+            6397638,
+            4171379
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            4727067,
+            4254818,
+            6626733,
+            4804601
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "problem-2",
+          "data-pptx-bounds": "465 318 350 250",
+          "shape_id": 17,
+          "bounds_emu": [
+            4429125,
+            3028950,
+            7762875,
+            5410200
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 18,
+          "bounds_emu": [
+            8172450,
+            3028950,
+            11506200,
+            5410200
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            8461248,
+            3146108,
+            8983033,
+            3762185
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            8467344,
+            3789998,
+            9865328,
+            4171379
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 21,
+          "bounds_emu": [
+            8470392,
+            4254818,
+            10712958,
+            4804601
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "problem-3",
+          "data-pptx-bounds": "858 318 350 250",
+          "shape_id": 22,
+          "bounds_emu": [
+            8172450,
+            3028950,
+            11506200,
+            5410200
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            680466,
+            6249352,
+            3200248,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 24,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 25,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 7,
+            "effect": "entrance_zoom",
+            "supported_effects": [
+              "entrance_zoom"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 23,
+            "preset_subtype": 16,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "in"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 12,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 17,
+            "effect": "entrance_wipe",
+            "supported_effects": [
+              "entrance_wipe"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 22,
+            "preset_subtype": 4,
+            "filter_name": "wipe(down)",
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 22,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 3,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P03_positioning.svg",
+      "page_role": "section",
+      "summary": {
+        "converted": 5,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 3
+      },
+      "preprocess": [],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            629602,
+            1905046,
+            834961
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            917258,
+            10026442,
+            1533335
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 120",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            629602,
+            10026442,
+            1533335
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            685800,
+            2000250,
+            11506200,
+            3238500
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            3371031,
+            2309812,
+            8820969,
+            2749867
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 7,
+          "bounds_emu": [
+            3931015,
+            2768918,
+            8260985,
+            3032951
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "center-message",
+          "data-pptx-bounds": "72 210 1136 130",
+          "shape_id": 8,
+          "bounds_emu": [
+            685800,
+            2000250,
+            11506200,
+            3238500
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            685800,
+            3714750,
+            5638800,
+            5524500
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 10,
+          "bounds_emu": [
+            1023366,
+            4020502,
+            1613360,
+            4225861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            1019556,
+            4396740,
+            3149628,
+            4748784
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            1021842,
+            4883468,
+            4488561,
+            5147501
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "ai-side",
+          "data-pptx-bounds": "72 390 520 190",
+          "shape_id": 13,
+          "bounds_emu": [
+            685800,
+            3714750,
+            5638800,
+            5524500
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            6553200,
+            3714750,
+            11506200,
+            5524500
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 15,
+          "bounds_emu": [
+            6890766,
+            4020502,
+            7555687,
+            4225861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            6886956,
+            4396740,
+            9017028,
+            4748784
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            6889242,
+            4883468,
+            9992487,
+            5147501
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "human-side",
+          "data-pptx-bounds": "688 390 520 190",
+          "shape_id": 18,
+          "bounds_emu": [
+            6553200,
+            3714750,
+            11506200,
+            5524500
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            680466,
+            6249352,
+            2431085,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 21,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 8,
+            "effect": "entrance_zoom",
+            "supported_effects": [
+              "entrance_zoom"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 23,
+            "preset_subtype": 16,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "in"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 13,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 18,
+            "effect": "entrance_wipe",
+            "supported_effects": [
+              "entrance_wipe"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 22,
+            "preset_subtype": 4,
+            "filter_name": "wipe(down)",
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 4,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P04_capabilities.svg",
+      "page_role": "content",
+      "summary": {
+        "converted": 4,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 2
+      },
+      "preprocess": [],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            591502,
+            2544006,
+            796861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            879158,
+            8716404,
+            1495235
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 116",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            591502,
+            8716404,
+            1495235
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "path",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            952500,
+            3143250,
+            11239500,
+            3152775
+          ],
+          "output_geometry": "custom",
+          "fidelity": "visual-only",
+          "geometry_source": "svg-authored"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            1466850,
+            2933700,
+            1885950,
+            3352800
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 7,
+          "bounds_emu": [
+            3695700,
+            2933700,
+            4114800,
+            3352800
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            5924550,
+            2933700,
+            6343650,
+            3352800
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            8153400,
+            2933700,
+            8572500,
+            3352800
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 10,
+          "bounds_emu": [
+            10382250,
+            2933700,
+            10801350,
+            3352800
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            1440070,
+            2355532,
+            1912731,
+            2678239
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            1215200,
+            3683318,
+            2137601,
+            3947351
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 13,
+          "bounds_emu": [
+            3430410,
+            2355532,
+            4380091,
+            2678239
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            3077489,
+            3683318,
+            4733010,
+            3947351
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 15,
+          "bounds_emu": [
+            5639017,
+            2355532,
+            6629183,
+            2678239
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            5171923,
+            3683318,
+            7096278,
+            3947351
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            7888110,
+            2355532,
+            8837791,
+            2678239
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 18,
+          "bounds_emu": [
+            7601883,
+            3683318,
+            9124016,
+            3947351
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            10116960,
+            2355532,
+            11066641,
+            2678239
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            9935232,
+            3683318,
+            11248368,
+            3947351
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "capability-line",
+          "data-pptx-bounds": "72 224 1136 270",
+          "shape_id": 21,
+          "bounds_emu": [
+            952500,
+            2355532,
+            11248368,
+            3947351
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 22,
+          "bounds_emu": [
+            685800,
+            4953000,
+            11506200,
+            5791200
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            982980,
+            5286375,
+            6490716,
+            5579745
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "capability-note",
+          "data-pptx-bounds": "72 520 1136 88",
+          "shape_id": 24,
+          "bounds_emu": [
+            685800,
+            4953000,
+            11506200,
+            5791200
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 25,
+          "bounds_emu": [
+            680466,
+            6249352,
+            2453488,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 26,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 27,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 21,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 24,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 5,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P05_workflow.svg",
+      "page_role": "content",
+      "summary": {
+        "converted": 7,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 5
+      },
+      "preprocess": [],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            591502,
+            2519202,
+            796861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            879158,
+            7825892,
+            1495235
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 116",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            591502,
+            7825892,
+            1495235
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            952500,
+            2381250,
+            1524000,
+            2952750
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            1089169,
+            2558415,
+            1387332,
+            2910459
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 7,
+          "bounds_emu": [
+            676656,
+            3234690,
+            1712671,
+            3586734
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            678942,
+            3702368,
+            1964817,
+            3966401
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            678942,
+            3988118,
+            1601343,
+            4252151
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "step-1",
+          "data-pptx-bounds": "72 230 250 260",
+          "shape_id": 10,
+          "bounds_emu": [
+            676656,
+            2381250,
+            1964817,
+            4252151
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            3505200,
+            2381250,
+            4076700,
+            2952750
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            3641869,
+            2558415,
+            3940032,
+            2910459
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 13,
+          "bounds_emu": [
+            3229356,
+            3234690,
+            4519803,
+            3586734
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            3231642,
+            3702368,
+            4426306,
+            3966401
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 15,
+          "bounds_emu": [
+            3231642,
+            3988118,
+            4517517,
+            4252151
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "step-2",
+          "data-pptx-bounds": "340 230 250 260",
+          "shape_id": 16,
+          "bounds_emu": [
+            3229356,
+            2381250,
+            4519803,
+            4252151
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            6057900,
+            2381250,
+            6629400,
+            2952750
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 18,
+          "bounds_emu": [
+            6194569,
+            2558415,
+            6492732,
+            2910459
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            5782056,
+            3234690,
+            6818071,
+            3586734
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            5784342,
+            3702368,
+            7433691,
+            3966401
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 21,
+          "bounds_emu": [
+            5784342,
+            3988118,
+            8115205,
+            4252151
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "step-3",
+          "data-pptx-bounds": "608 230 250 260",
+          "shape_id": 22,
+          "bounds_emu": [
+            5782056,
+            2381250,
+            8115205,
+            4252151
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            8610600,
+            2381250,
+            9182100,
+            2952750
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 24,
+          "bounds_emu": [
+            8747269,
+            2558415,
+            9045432,
+            2910459
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 25,
+          "bounds_emu": [
+            8334756,
+            3234690,
+            9370771,
+            3586734
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 26,
+          "bounds_emu": [
+            8337042,
+            3702368,
+            9441180,
+            3966401
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 27,
+          "bounds_emu": [
+            8337042,
+            3988118,
+            9077706,
+            4252151
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "step-4",
+          "data-pptx-bounds": "876 230 250 260",
+          "shape_id": 28,
+          "bounds_emu": [
+            8334756,
+            2381250,
+            9441180,
+            4252151
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "path",
+          "decision": "native",
+          "shape_id": 29,
+          "bounds_emu": [
+            1619250,
+            2667000,
+            8534400,
+            2676525
+          ],
+          "output_geometry": "custom",
+          "fidelity": "visual-only",
+          "geometry_source": "svg-authored"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "workflow-connectors",
+          "data-pptx-bounds": "170 270 726 20",
+          "shape_id": 30,
+          "bounds_emu": [
+            1619250,
+            2667000,
+            8534400,
+            2676525
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 31,
+          "bounds_emu": [
+            680466,
+            6249352,
+            3282391,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 32,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 33,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 10,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 16,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 22,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 28,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 30,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 6,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P06_architecture.svg",
+      "page_role": "content",
+      "summary": {
+        "converted": 8,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 5
+      },
+      "preprocess": [
+        {
+          "action": "flatten-positional-tspans",
+          "merge_paragraphs": true
+        }
+      ],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            591502,
+            3143120,
+            796861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            879158,
+            8271148,
+            1495235
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 116",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            591502,
+            8271148,
+            1495235
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            685800,
+            2190750,
+            2686050,
+            4572000
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            947166,
+            2458402,
+            1797192,
+            2663761
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 7,
+          "bounds_emu": [
+            944880,
+            2924175,
+            1882140,
+            3217545
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            944880,
+            3267075,
+            1952244,
+            3560445
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            944880,
+            3609975,
+            2403920,
+            3903345
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "channels",
+          "data-pptx-bounds": "72 230 210 250",
+          "shape_id": 10,
+          "bounds_emu": [
+            685800,
+            2190750,
+            2686050,
+            4572000
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            3162300,
+            2190750,
+            5638800,
+            4572000
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            3461766,
+            2458402,
+            4873249,
+            2663761
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 13,
+          "bounds_emu": [
+            3457956,
+            2948940,
+            4844415,
+            3681984
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            3460242,
+            3835718,
+            5136852,
+            4099751
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "gateway",
+          "data-pptx-bounds": "332 230 260 250",
+          "shape_id": 15,
+          "bounds_emu": [
+            3162300,
+            2190750,
+            5638800,
+            4572000
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            6115050,
+            2190750,
+            8591550,
+            4572000
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            6414516,
+            2458402,
+            7049369,
+            2663761
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 18,
+          "bounds_emu": [
+            6411468,
+            2965132,
+            8111442,
+            3668839
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            6412992,
+            3835718,
+            8244078,
+            4099751
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "agents",
+          "data-pptx-bounds": "642 230 260 250",
+          "shape_id": 20,
+          "bounds_emu": [
+            6115050,
+            2190750,
+            8591550,
+            4572000
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 21,
+          "bounds_emu": [
+            9067800,
+            2190750,
+            11506200,
+            4572000
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 22,
+          "bounds_emu": [
+            9367266,
+            2458402,
+            10631957,
+            2663761
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            9364980,
+            2943225,
+            11513820,
+            4265295
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "data-layer",
+          "data-pptx-bounds": "952 230 256 250",
+          "shape_id": 24,
+          "bounds_emu": [
+            9067800,
+            2190750,
+            11513820,
+            4572000
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "path",
+          "decision": "native",
+          "shape_id": 25,
+          "bounds_emu": [
+            2686050,
+            3381375,
+            9067800,
+            3390900
+          ],
+          "output_geometry": "custom",
+          "fidelity": "visual-only",
+          "geometry_source": "svg-authored"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "architecture-connectors",
+          "data-pptx-bounds": "282 345 670 20",
+          "shape_id": 26,
+          "bounds_emu": [
+            2686050,
+            3381375,
+            9067800,
+            3390900
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 27,
+          "bounds_emu": [
+            678180,
+            5305425,
+            7116607,
+            5598795
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 28,
+          "bounds_emu": [
+            679704,
+            5642610,
+            6022848,
+            5877306
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "tech-footer",
+          "data-pptx-bounds": "72 540 1136 74",
+          "shape_id": 29,
+          "bounds_emu": [
+            678180,
+            5305425,
+            7116607,
+            5877306
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 30,
+          "bounds_emu": [
+            680466,
+            6249352,
+            2528164,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 31,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 32,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 10,
+            "effect": "entrance_wipe",
+            "supported_effects": [
+              "entrance_wipe"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 22,
+            "preset_subtype": 4,
+            "filter_name": "wipe(down)",
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 15,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 20,
+            "effect": "entrance_zoom",
+            "supported_effects": [
+              "entrance_zoom"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 23,
+            "preset_subtype": 16,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "in"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 24,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 26,
+            "effect": "entrance_wipe",
+            "supported_effects": [
+              "entrance_wipe"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 22,
+            "preset_subtype": 4,
+            "filter_name": "wipe(down)",
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 7,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P07_security.svg",
+      "page_role": "content",
+      "summary": {
+        "converted": 7,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 1
+      },
+      "preprocess": [],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            591502,
+            2315337,
+            796861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            879158,
+            9606915,
+            1495235
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 116",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            591502,
+            9606915,
+            1495235
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            4876800,
+            2257425,
+            7315200,
+            4695825
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            5391150,
+            2771775,
+            6800850,
+            4181475
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 7,
+          "bounds_emu": [
+            5672642,
+            3180398,
+            6519357,
+            3561779
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            5886450,
+            3571875,
+            6305550,
+            3865245
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "security-core",
+          "data-pptx-bounds": "450 240 380 260",
+          "shape_id": 9,
+          "bounds_emu": [
+            4876800,
+            2257425,
+            7315200,
+            4695825
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 10,
+          "bounds_emu": [
+            685800,
+            2190750,
+            3543300,
+            3333750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            966216,
+            2458402,
+            1132370,
+            2663761
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            963930,
+            2752725,
+            2796540,
+            3046095
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 13,
+          "bounds_emu": [
+            965835,
+            3059906,
+            3480120,
+            3279934
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "rule-1",
+          "data-pptx-bounds": "72 230 300 120",
+          "shape_id": 14,
+          "bounds_emu": [
+            685800,
+            2190750,
+            3543300,
+            3333750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 15,
+          "bounds_emu": [
+            8648700,
+            2190750,
+            11506200,
+            3333750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            8929116,
+            2458402,
+            9095270,
+            2663761
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            8926830,
+            2752725,
+            10968770,
+            3046095
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 18,
+          "bounds_emu": [
+            8928735,
+            3059906,
+            11420831,
+            3279934
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "rule-2",
+          "data-pptx-bounds": "908 230 300 120",
+          "shape_id": 19,
+          "bounds_emu": [
+            8648700,
+            2190750,
+            11506200,
+            3333750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            685800,
+            4476750,
+            3543300,
+            5619750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 21,
+          "bounds_emu": [
+            966216,
+            4744402,
+            1132370,
+            4949761
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 22,
+          "bounds_emu": [
+            963930,
+            5038725,
+            2594610,
+            5332095
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            965835,
+            5345906,
+            3238881,
+            5565934
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "rule-3",
+          "data-pptx-bounds": "72 470 300 120",
+          "shape_id": 24,
+          "bounds_emu": [
+            685800,
+            4476750,
+            3543300,
+            5619750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 25,
+          "bounds_emu": [
+            8648700,
+            4476750,
+            11506200,
+            5619750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 26,
+          "bounds_emu": [
+            8929116,
+            4744402,
+            9095270,
+            4949761
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 27,
+          "bounds_emu": [
+            8926830,
+            5038725,
+            10557510,
+            5332095
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 28,
+          "bounds_emu": [
+            8928735,
+            5345906,
+            10851871,
+            5565934
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "rule-4",
+          "data-pptx-bounds": "908 470 300 120",
+          "shape_id": 29,
+          "bounds_emu": [
+            8648700,
+            4476750,
+            11506200,
+            5619750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 30,
+          "bounds_emu": [
+            680466,
+            6249352,
+            2699918,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 31,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 32,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 9,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 8,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P08_surfaces.svg",
+      "page_role": "content",
+      "summary": {
+        "converted": 6,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 4
+      },
+      "preprocess": [],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            591502,
+            2543366,
+            796861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            879158,
+            9161659,
+            1495235
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 116",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            591502,
+            9161659,
+            1495235
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            685800,
+            2095500,
+            3924300,
+            5238750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            685800,
+            2095500,
+            3924300,
+            2686050
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 7,
+          "bounds_emu": [
+            952500,
+            2266950,
+            1257300,
+            2571750
+          ],
+          "output_geometry": "preset",
+          "preset": "roundRect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            1045851,
+            2348389,
+            1163949,
+            2597753
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            1383792,
+            2330768,
+            2239338,
+            2594801
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 10,
+          "bounds_emu": [
+            981456,
+            2967990,
+            2017471,
+            3320034
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            984123,
+            3424714,
+            2547899,
+            3674078
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            990600,
+            4000500,
+            3028950,
+            4171950
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 13,
+          "bounds_emu": [
+            990600,
+            4324350,
+            2514600,
+            4495800
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            984885,
+            4774406,
+            2526675,
+            4994434
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "surface-landing",
+          "data-pptx-bounds": "72 220 340 330",
+          "shape_id": 15,
+          "bounds_emu": [
+            685800,
+            2095500,
+            3924300,
+            5238750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            4476750,
+            2095500,
+            7715250,
+            5238750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            4476750,
+            2095500,
+            4972050,
+            5238750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 18,
+          "bounds_emu": [
+            4581525,
+            2238375,
+            4867275,
+            2524125
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            4669018,
+            2318385,
+            4779782,
+            2553081
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            5252847,
+            2485549,
+            6179205,
+            2676239
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 21,
+          "bounds_emu": [
+            5248656,
+            2853690,
+            6539103,
+            3205734
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 22,
+          "bounds_emu": [
+            5251323,
+            3310414,
+            6866793,
+            3559778
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            5257800,
+            3905250,
+            7296150,
+            4114800
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 24,
+          "bounds_emu": [
+            5257800,
+            4305300,
+            6896100,
+            4514850
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 25,
+          "bounds_emu": [
+            5252085,
+            4774406,
+            6793875,
+            4994434
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "surface-workspace",
+          "data-pptx-bounds": "470 220 340 330",
+          "shape_id": 26,
+          "bounds_emu": [
+            4476750,
+            2095500,
+            7715250,
+            5238750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 27,
+          "bounds_emu": [
+            8267700,
+            2095500,
+            11506200,
+            5238750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 28,
+          "bounds_emu": [
+            8267700,
+            2095500,
+            11506200,
+            2686050
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 29,
+          "bounds_emu": [
+            8420100,
+            2238375,
+            8724900,
+            2543175
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 30,
+          "bounds_emu": [
+            8517118,
+            2327910,
+            8627882,
+            2562606
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 31,
+          "bounds_emu": [
+            8851392,
+            2311718,
+            9706938,
+            2575751
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 32,
+          "bounds_emu": [
+            8563356,
+            2967990,
+            9599371,
+            3320034
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 33,
+          "bounds_emu": [
+            8566023,
+            3424714,
+            10698434,
+            3674078
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 34,
+          "bounds_emu": [
+            8572500,
+            4000500,
+            10763250,
+            4171950
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 35,
+          "bounds_emu": [
+            8572500,
+            4324350,
+            10306050,
+            4495800
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 36,
+          "bounds_emu": [
+            8566785,
+            4774406,
+            10108575,
+            4994434
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "surface-customer",
+          "data-pptx-bounds": "868 220 340 330",
+          "shape_id": 37,
+          "bounds_emu": [
+            8267700,
+            2095500,
+            11506200,
+            5238750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 38,
+          "bounds_emu": [
+            679704,
+            5661660,
+            4568952,
+            5896356
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "source-note",
+          "data-pptx-bounds": "72 580 1136 44",
+          "shape_id": 39,
+          "bounds_emu": [
+            679704,
+            5661660,
+            4568952,
+            5896356
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 40,
+          "bounds_emu": [
+            680466,
+            6249352,
+            2886608,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 41,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 42,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 15,
+            "effect": "entrance_zoom",
+            "supported_effects": [
+              "entrance_zoom"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 23,
+            "preset_subtype": 16,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "in"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 26,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 37,
+            "effect": "entrance_wipe",
+            "supported_effects": [
+              "entrance_wipe"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 22,
+            "preset_subtype": 4,
+            "filter_name": "wipe(down)",
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 39,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 9,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P09_scenarios.svg",
+      "page_role": "content",
+      "summary": {
+        "converted": 6,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 4
+      },
+      "preprocess": [
+        {
+          "action": "flatten-positional-tspans",
+          "merge_paragraphs": true
+        }
+      ],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            591502,
+            1684218,
+            796861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            879158,
+            7825892,
+            1495235
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 116",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            591502,
+            7825892,
+            1495235
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            685800,
+            2095500,
+            4019550,
+            5238750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            985266,
+            2401252,
+            2003420,
+            2606611
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 7,
+          "bounds_emu": [
+            980694,
+            2856548,
+            2378678,
+            3237929
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            983742,
+            3359468,
+            2394776,
+            3947351
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            990600,
+            4457700,
+            2990850,
+            4495800
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 10,
+          "bounds_emu": [
+            984504,
+            4728210,
+            2289048,
+            4962906
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "scenario-rfq",
+          "data-pptx-bounds": "72 220 350 330",
+          "shape_id": 11,
+          "bounds_emu": [
+            685800,
+            2095500,
+            4019550,
+            5238750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            4429125,
+            2095500,
+            7762875,
+            5238750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 13,
+          "bounds_emu": [
+            4728591,
+            2401252,
+            5746745,
+            2606611
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            4724019,
+            2856548,
+            5846369,
+            3237929
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 15,
+          "bounds_emu": [
+            4727067,
+            3359468,
+            6455283,
+            3947351
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            4733925,
+            4457700,
+            6734175,
+            4495800
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            4727829,
+            4728210,
+            6355461,
+            4962906
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "scenario-rag",
+          "data-pptx-bounds": "465 220 350 330",
+          "shape_id": 18,
+          "bounds_emu": [
+            4429125,
+            2095500,
+            7762875,
+            5238750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            8172450,
+            2095500,
+            11506200,
+            5238750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            8471916,
+            2401252,
+            9490070,
+            2606611
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 21,
+          "bounds_emu": [
+            8467344,
+            2856548,
+            9589694,
+            3237929
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 22,
+          "bounds_emu": [
+            8470392,
+            3359468,
+            10241471,
+            3947351
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            8477250,
+            4457700,
+            10477500,
+            4495800
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 24,
+          "bounds_emu": [
+            8471154,
+            4728210,
+            9775698,
+            4962906
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "scenario-email",
+          "data-pptx-bounds": "858 220 350 330",
+          "shape_id": 25,
+          "bounds_emu": [
+            8172450,
+            2095500,
+            11506200,
+            5238750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 26,
+          "bounds_emu": [
+            679704,
+            5661660,
+            4429963,
+            5896356
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "scenario-note",
+          "data-pptx-bounds": "72 580 1136 44",
+          "shape_id": 27,
+          "bounds_emu": [
+            679704,
+            5661660,
+            4429963,
+            5896356
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 28,
+          "bounds_emu": [
+            680466,
+            6249352,
+            2281733,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 29,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 30,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 11,
+            "effect": "entrance_zoom",
+            "supported_effects": [
+              "entrance_zoom"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 23,
+            "preset_subtype": 16,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "in"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 18,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 25,
+            "effect": "entrance_wipe",
+            "supported_effects": [
+              "entrance_wipe"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 22,
+            "preset_subtype": 4,
+            "filter_name": "wipe(down)",
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 27,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 10,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P10_status.svg",
+      "page_role": "content",
+      "summary": {
+        "converted": 4,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 2
+      },
+      "preprocess": [
+        {
+          "action": "flatten-positional-tspans",
+          "merge_paragraphs": true
+        }
+      ],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            591502,
+            2275492,
+            796861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            879158,
+            10052171,
+            1495235
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 116",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            591502,
+            10052171,
+            1495235
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            685800,
+            2095500,
+            6019800,
+            5619750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            1023366,
+            2401252,
+            2679200,
+            2606611
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 7,
+          "bounds_emu": [
+            1018794,
+            2780348,
+            2968047,
+            3161729
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            1021842,
+            3283268,
+            3950208,
+            4233101
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            1028700,
+            4591050,
+            3124200,
+            4705350
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 10,
+          "bounds_emu": [
+            1028700,
+            4591050,
+            2952750,
+            4705350
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            3270504,
+            4575810,
+            4276192,
+            4810506
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            1028700,
+            5010150,
+            3124200,
+            5124450
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 13,
+          "bounds_emu": [
+            1028700,
+            5010150,
+            3086100,
+            5124450
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            3270504,
+            4994910,
+            4440000,
+            5229606
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "done-panel",
+          "data-pptx-bounds": "72 220 560 370",
+          "shape_id": 15,
+          "bounds_emu": [
+            685800,
+            2095500,
+            6019800,
+            5619750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            6477000,
+            2095500,
+            11506200,
+            5619750
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            6814566,
+            2401252,
+            9247030,
+            2606611
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 18,
+          "bounds_emu": [
+            6809994,
+            2780348,
+            8759247,
+            3161729
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            6813042,
+            3283268,
+            9153334,
+            3547301
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            6813042,
+            3626168,
+            9676800,
+            3890201
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 21,
+          "bounds_emu": [
+            6813042,
+            3969068,
+            9880283,
+            4233101
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 22,
+          "bounds_emu": [
+            6819900,
+            4591050,
+            10820400,
+            4610100
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            6813804,
+            4880610,
+            8304124,
+            5115306
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "boundary-panel",
+          "data-pptx-bounds": "680 220 528 370",
+          "shape_id": 24,
+          "bounds_emu": [
+            6477000,
+            2095500,
+            11506200,
+            5619750
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 25,
+          "bounds_emu": [
+            680466,
+            6249352,
+            2692451,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 26,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 27,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 15,
+            "effect": "entrance_zoom",
+            "supported_effects": [
+              "entrance_zoom"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 23,
+            "preset_subtype": 16,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "in"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 24,
+            "effect": "entrance_fade",
+            "supported_effects": [
+              "entrance_fade"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 10,
+            "preset_subtype": 0,
+            "filter_name": "fade",
+            "effect_options": {},
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    },
+    {
+      "slide_num": 11,
+      "svg": "projects\\nanoclaw_product_intro_ppt169_20260728\\svg_output\\P11_roadmap.svg",
+      "page_role": "ending",
+      "summary": {
+        "converted": 4,
+        "skipped": 0,
+        "promoted_backgrounds": 1,
+        "media_files": 0,
+        "package_files": 0,
+        "relationships": 0,
+        "animation_targets": 2
+      },
+      "preprocess": [],
+      "events": [
+        {
+          "tag": "rect",
+          "decision": "native-background",
+          "reason": "promoted-full-canvas-rect-to-bgPr"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 2,
+          "bounds_emu": [
+            680466,
+            591502,
+            1684218,
+            796861
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 3,
+          "bounds_emu": [
+            669798,
+            879158,
+            7825892,
+            1495235
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "header",
+          "data-pptx-bounds": "72 48 1136 116",
+          "shape_id": 4,
+          "bounds_emu": [
+            669798,
+            591502,
+            7825892,
+            1495235
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "path",
+          "decision": "native",
+          "shape_id": 5,
+          "bounds_emu": [
+            1162050,
+            3143250,
+            10953750,
+            3152775
+          ],
+          "output_geometry": "custom",
+          "fidelity": "visual-only",
+          "geometry_source": "svg-authored"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 6,
+          "bounds_emu": [
+            1485900,
+            2819400,
+            2133600,
+            3467100
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 7,
+          "bounds_emu": [
+            5772150,
+            2819400,
+            6419850,
+            3467100
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "circle",
+          "decision": "native",
+          "shape_id": 8,
+          "bounds_emu": [
+            10058400,
+            2819400,
+            10706100,
+            3467100
+          ],
+          "output_geometry": "preset",
+          "preset": "ellipse",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 9,
+          "bounds_emu": [
+            1660669,
+            3025140,
+            1958832,
+            3377184
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 10,
+          "bounds_emu": [
+            5946919,
+            3025140,
+            6245082,
+            3377184
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 11,
+          "bounds_emu": [
+            10233169,
+            3025140,
+            10531332,
+            3377184
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 12,
+          "bounds_emu": [
+            1291742,
+            3749040,
+            2327757,
+            4101084
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 13,
+          "bounds_emu": [
+            1014938,
+            4148614,
+            2604561,
+            4397978
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 14,
+          "bounds_emu": [
+            5577992,
+            3749040,
+            6614007,
+            4101084
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 15,
+          "bounds_emu": [
+            5029794,
+            4148614,
+            7162205,
+            4397978
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 16,
+          "bounds_emu": [
+            9864242,
+            3749040,
+            10900257,
+            4101084
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 17,
+          "bounds_emu": [
+            9587438,
+            4148614,
+            11177061,
+            4397978
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "roadmap",
+          "data-pptx-bounds": "72 220 1136 250",
+          "shape_id": 18,
+          "bounds_emu": [
+            1014938,
+            2819400,
+            11177061,
+            4397978
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "rect",
+          "decision": "native",
+          "shape_id": 19,
+          "bounds_emu": [
+            685800,
+            4953000,
+            11506200,
+            5810250
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 20,
+          "bounds_emu": [
+            980694,
+            5275898,
+            4917636,
+            5657279
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 21,
+          "bounds_emu": [
+            7847076,
+            5340668,
+            11132058,
+            5604701
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "closing",
+          "data-pptx-bounds": "72 520 1136 90",
+          "shape_id": 22,
+          "bounds_emu": [
+            685800,
+            4953000,
+            11506200,
+            5810250
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 23,
+          "bounds_emu": [
+            680466,
+            6249352,
+            2281733,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "text",
+          "decision": "native",
+          "shape_id": 24,
+          "bounds_emu": [
+            11027340,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "preset",
+          "preset": "rect",
+          "fidelity": "native-normalized"
+        },
+        {
+          "tag": "g",
+          "decision": "native",
+          "id": "footer",
+          "data-pptx-bounds": "72 650 1136 28",
+          "shape_id": 25,
+          "bounds_emu": [
+            680466,
+            6249352,
+            11511534,
+            6454711
+          ],
+          "output_geometry": "group",
+          "fidelity": "visual-only"
+        }
+      ],
+      "motion": {
+        "carrier": "direct",
+        "logical_count": 1,
+        "effect": "push",
+        "effect_namespace": "http://schemas.openxmlformats.org/presentationml/2006/main",
+        "fallback_effect": null,
+        "fallback_effect_namespace": null,
+        "duration_ms": 450,
+        "speed": null,
+        "advance_on_click": true,
+        "advance_after_ms": null,
+        "effect_attributes": {
+          "dir": "r"
+        },
+        "canonical_effect": "push",
+        "effect_options": {
+          "direction": "right"
+        }
+      },
+      "animation": {
+        "timing_count": 1,
+        "trigger": "on-click",
+        "rows": [
+          {
+            "shape_id": 18,
+            "effect": "entrance_wipe",
+            "supported_effects": [
+              "entrance_wipe"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 22,
+            "preset_subtype": 4,
+            "filter_name": "wipe(down)",
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          },
+          {
+            "shape_id": 22,
+            "effect": "entrance_fly",
+            "supported_effects": [
+              "entrance_fly"
+            ],
+            "preset_class": "entr",
+            "trigger": "on-click",
+            "duration_ms": 450,
+            "offset_ms": 0,
+            "preset_id": 2,
+            "preset_subtype": 4,
+            "filter_name": null,
+            "effect_options": {
+              "direction": "down"
+            },
+            "trigger_shape_id": null,
+            "repeat_count": null,
+            "repeat_duration_ms": null,
+            "auto_reverse": false,
+            "rewind": false,
+            "accelerate": 0.0,
+            "decelerate": 0.0,
+            "bounce_end": 0.0,
+            "restart": "never",
+            "after_effect": "none",
+            "after_effect_color": null,
+            "sound_relationship_id": null,
+            "sound_name": null,
+            "playback_duration_ms": 450
+          }
+        ],
+        "audio_target_ids": []
+      }
+    }
+  ]
+}

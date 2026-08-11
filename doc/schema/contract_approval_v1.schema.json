@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nanoclaw:contract-approval:v1",
+  "title": "NanoClaw Contract Approval Decision v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "contract_id", "contract_version", "artifact_id", "artifact_sha256", "etag", "action"],
+  "properties": {
+    "schema_version": {"const": "trade-case.v1"},
+    "contract_id": {"$ref": "#/$defs/id"},
+    "contract_version": {"type": "integer", "minimum": 1},
+    "artifact_id": {"$ref": "#/$defs/id"},
+    "artifact_sha256": {"$ref": "#/$defs/hash"},
+    "etag": {"type": "string", "pattern": "^\\\"contract:[^\\\"]+:[1-9][0-9]*:[0-9a-f]{64}\\\"$"},
+    "action": {"enum": ["approve", "request_revision"]},
+    "reason": {"type": "string", "minLength": 1, "maxLength": 4000}
+  },
+  "allOf": [
+    {"if": {"properties": {"action": {"const": "request_revision"}}}, "then": {"required": ["reason"]}}
+  ],
+  "$defs": {
+    "id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

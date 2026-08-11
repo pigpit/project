@@ -1,0 +1,1 @@
+CLI、Web、QQ、飞书、邮件和客户门户通过 MessageBus 与 Gateway 接入。Gateway 负责路由、会话隔离和并发控制，再把请求交给 Internal Agent 或 Customer Agent。右侧能力层包含 MCP、业务工具、RAG 和记忆；本地默认使用 SQLite，MySQL、pgvector、Milvus 和 Elasticsearch 需要显式切换与单独验收。当前代码基线使用 Python 三点十一点九、FastAPI 零点一三六点一、MCP 一点二十七点零，并提供 Docker Compose 部署入口。

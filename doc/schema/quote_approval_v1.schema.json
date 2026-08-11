@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nanoclaw:quote-approval:v1",
+  "title": "NanoClaw Quote Approval Decision v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "quote_id", "quote_version", "content_hash", "calculation_hash", "etag", "action"],
+  "properties": {
+    "schema_version": {"const": "trade-case.v1"},
+    "quote_id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "quote_version": {"type": "integer", "minimum": 1},
+    "content_hash": {"$ref": "#/$defs/hash"},
+    "calculation_hash": {"$ref": "#/$defs/hash"},
+    "etag": {"type": "string", "pattern": "^\\\"quote:[^\\\"]+:[1-9][0-9]*:[0-9a-f]{64}:[0-9a-f]{64}\\\"$"},
+    "action": {"enum": ["approve", "request_revision"]},
+    "reason": {"type": "string", "minLength": 1, "maxLength": 4000}
+  },
+  "allOf": [
+    {"if": {"properties": {"action": {"const": "request_revision"}}}, "then": {"required": ["reason"]}}
+  ],
+  "$defs": {"hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}
